@@ -1,0 +1,17 @@
+Credits:
+
+Fishing mech inspired by https://www.artstation.com/artwork/L8bkv
+
+Genetics mech from concept art from https://www.reddit.com/r/HeroDraft/
+
+Carrier mech from https://www.artstation.com/artwork/KQwvX
+
+Cooking bot from https://www.artstation.com/artwork/6xg5n
+
+Shot: https://freesound.org/people/original_sound/sounds/376817/
+
+Another shot: https://freesound.org/people/CJDeets/sounds/476740/
+
+Needle shot: https://freesound.org/people/CJDeets/sounds/476740/
+
+Cyberpunk Background: https://www.freepik.com/free-vector/cyberpunk-retro-futuristic-poster-vector-illustration_31173219.htm#query=cyberpunk%20pattern&position=4&from_view=keyword&track=ais
